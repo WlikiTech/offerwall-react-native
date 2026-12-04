@@ -1,5 +1,5 @@
 node_modules/
-lib/
+# lib/ is committed: apps install this module from git, without building it
 *.tgz
 .DS_Store
 

@@ -10,11 +10,15 @@ Full documentation: https://offer.trackopia.in/docs/react-native
 ## 1. Add it
 
 ```sh
-npm install @rewardrail/react-native-offerwall     # or the package Rewardrail gives you
+npm install github:WlikiTech/offerwall-react-native#0.1.1
+# yarn add github:WlikiTech/offerwall-react-native#0.1.1
 ```
 
-**Android.** Nothing else: the module is autolinked and the native SDK comes from Maven Central. Your app's
-`minSdkVersion` must be 23 or higher (React Native's default is 24).
+The package is installed as `@rewardrail/react-native-offerwall` (it is not on the npm registry; the built JavaScript
+is in the repository, so nothing is compiled on install).
+
+**Android.** Nothing else: the module is autolinked and brings the native SDK from Rewardrail's Maven repository
+(`https://offer.trackopia.in/maven`). Your app's `minSdkVersion` must be 23 or higher (React Native's default is 24).
 
 **iOS.** The native SDK is not on CocoaPods trunk, so tell CocoaPods where it is. In `ios/Podfile`, inside your app's
 target:

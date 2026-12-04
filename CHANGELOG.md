@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.1
+
+- Install from git: `npm install github:WlikiTech/offerwall-react-native#0.1.1`. The built JavaScript (`lib/`) is in
+  the repository, so the install compiles nothing.
+- Android: the native SDK `com.rewardrail:offerwall:0.1.0` comes from Rewardrail's Maven repository
+  (`https://offer.trackopia.in/maven`), added by the module. No change to the API.
+
 ## 0.1.0
 
 First release.

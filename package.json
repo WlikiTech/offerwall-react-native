@@ -1,6 +1,6 @@
 {
   "name": "@rewardrail/react-native-offerwall",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Rewardrail offerwall for React Native apps: a thin wrapper over the Rewardrail Android and iOS SDKs.",
   "license": "SEE LICENSE IN LICENSE",
   "author": "Rewardrail",

@@ -6,7 +6,7 @@
 // Optional Gradle properties, in the app's android/gradle.properties:
 //   rewardrail.offerwallVersion=0.1.0          the native SDK version (default below)
 //   rewardrail.localRepo=../../path/to/repo    a local Maven repository with com.rewardrail:offerwall, for
-//                                              development before the SDK is on Maven Central (relative to the
+//                                              development of the native SDK itself (relative to the
 //                                              app's android/ folder). In this repository:
 //                                              sdk/android/offerwall/build/repo, written by
 //                                              ./gradlew :offerwall:publishReleasePublicationToLocalRepository
@@ -46,6 +46,11 @@ repositories {
       url rootProject.file(localRepo)
       content { includeGroup "com.rewardrail" }
     }
+  }
+  // the native SDK is served from Rewardrail's own Maven repository; only com.rewardrail is asked there
+  maven {
+    url "https://offer.trackopia.in/maven"
+    content { includeGroup "com.rewardrail" }
   }
   mavenCentral()
   google()
