@@ -1,0 +1,37 @@
+node_modules/
+lib/
+*.tgz
+.DS_Store
+
+# Android
+android/build/
+android/.gradle/
+android/.cxx/
+android/local.properties
+*.iml
+.idea/
+
+# iOS
+ios/build/
+xcuserdata/
+DerivedData/
+
+# Example app: local demo config (placement key, app secret) is never committed
+example/rewardrail.local.json
+example/android/.gradle/
+example/android/build/
+example/android/app/build/
+example/android/app/.cxx/
+example/android/local.properties
+example/ios/Pods/
+example/ios/build/
+example/ios/.xcode.env.local
+example/vendor/
+*.jsbundle
+.metro-health-check*
+coverage/
+
+# Example app: the signed demo link (scripts/sign-link.js)
+example/rewardrail.link.json
+example/android/
+example/ios/
