@@ -4,7 +4,7 @@
 // Gradle plugin), as for every React Native library.
 //
 // Optional Gradle properties, in the app's android/gradle.properties:
-//   rewardrail.offerwallVersion=0.1.0          the native SDK version (default below)
+//   rewardrail.offerwallVersion=0.1.1          the native SDK version (default below)
 //   rewardrail.localRepo=../../path/to/repo    a local Maven repository with com.rewardrail:offerwall, for
 //                                              development of the native SDK itself (relative to the
 //                                              app's android/ folder). In this repository:
@@ -18,7 +18,7 @@ def safeExtGet(name, fallback) {
   return rootProject.ext.has(name) ? rootProject.ext.get(name) : fallback
 }
 
-def offerwallVersion = rootProject.findProperty("rewardrail.offerwallVersion") ?: "0.1.0"
+def offerwallVersion = rootProject.findProperty("rewardrail.offerwallVersion") ?: "0.1.1"
 def localRepo = rootProject.findProperty("rewardrail.localRepo")
 
 android {

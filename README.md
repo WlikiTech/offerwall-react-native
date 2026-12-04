@@ -10,8 +10,8 @@ Full documentation: https://offer.trackopia.in/docs/react-native
 ## 1. Add it
 
 ```sh
-npm install github:WlikiTech/offerwall-react-native#0.1.1
-# yarn add github:WlikiTech/offerwall-react-native#0.1.1
+npm install github:WlikiTech/offerwall-react-native#0.1.2
+# yarn add github:WlikiTech/offerwall-react-native#0.1.2
 ```
 
 The package is installed as `@rewardrail/react-native-offerwall` (it is not on the npm registry; the built JavaScript

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.2
+
+- Install from git: `npm install github:WlikiTech/offerwall-react-native#0.1.2`.
+- Android: native SDK `com.rewardrail:offerwall:0.1.1`, which checks the device with Google Play Integrity under
+  Rewardrail's Google Cloud project. No change to the API.
+
 ## 0.1.1
 
 - Install from git: `npm install github:WlikiTech/offerwall-react-native#0.1.1`. The built JavaScript (`lib/`) is in

@@ -15,7 +15,7 @@ export type {
 export { RewardrailError } from './errors';
 
 /** This package's version. */
-export const VERSION = '0.1.1';
+export const VERSION = '0.1.2';
 
 let emitter: NativeEventEmitter | null = null;
 let emitterFor: NativeRewardrailModule | null = null;

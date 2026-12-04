@@ -2,7 +2,7 @@ import type { OfferwallListener, OfferwallOptions, UserLink } from './types';
 export type { OfferwallListener, OfferwallOptions, RewardrailErrorCode, RewardrailErrorLike, UserLink, } from './types';
 export { RewardrailError } from './errors';
 /** This package's version. */
-export declare const VERSION = "0.1.1";
+export declare const VERSION = "0.1.2";
 /**
  * Rewardrail Offerwall for React Native.
  *
